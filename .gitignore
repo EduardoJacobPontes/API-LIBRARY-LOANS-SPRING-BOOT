@@ -1,0 +1,13 @@
+# Build do Maven
+target/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Variáveis de ambiente locais
+.env
